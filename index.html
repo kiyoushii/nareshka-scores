@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f4fb">
   <title>Калькулятор баллов ЕГЭ и ОГЭ · Нарешка</title>
-  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
   <style>
     :root {
       color-scheme: light;
@@ -314,10 +313,6 @@
       render();
     });
     renderSubjects();
-    window.addEventListener('DOMContentLoaded', () => {
-      window.Telegram?.WebApp?.ready();
-      window.Telegram?.WebApp?.expand();
-    });
   </script>
 </body>
 </html>
